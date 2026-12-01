@@ -88,14 +88,6 @@ Todavía tenemos funcionalidades que completar, como la autenticación real con 
 
 La autenticación de esta versión es **simulada**: no se deben utilizar contraseñas reales. Las reservas locales de Room son datos de demostración y no se sincronizan todavía con otros dispositivos.
 
-## Equipo
-
-- **Axel:** configuración e integración del proyecto; Parqueos, Reservas e Historial.
-- **Kennet:** Dashboard, Anuncios, Perfil y Configuración.
-- **Junior:** Reportes y Áreas Comunes.
-
-Cada integrante trabaja sus módulos en ramas de Git y después integramos los cambios al proyecto principal.
-
 ## Próximos pasos
 
 Continuaremos con Firebase Authentication y Firestore, el manejo de roles, la sincronización de datos locales y las funciones pendientes de los módulos. También seguiremos probando la navegación, los estados MVI y el comportamiento cuando no hay conexión.
